@@ -1,5 +1,22 @@
-#  About Me:
-I am a Computer Science and Engineering student focused on Python Development, Data Analytics, and Machine Learning. I apply programming and data-driven techniques to solve problems, analyze complex datasets, and develop practical solutions. My technical expertise includes Python, NumPy, Pandas, Matplotlib, Seaborn, and SQL. I build projects that demonstrate my technical abilities, problem-solving skills, and passion for technology. I am committed to creating efficient, innovative solutions and advancing my career in software development and data science.
+
+
+Hi, I'm Athmik 
+
+
+Computer Science & Engineering student turning data into practical solutions.
+
+ 
+
+
+ About Me
+ Focused on Python development, data analytics and machine learning
+ I enjoy solving problems and making sense of complex datasets
+ Building toward a career in software development and data science
+ Tech Stack
+     
+ GitHub Stats
+   
+
 
 
 ##  Socials:
